@@ -68,10 +68,11 @@ Away from code I photograph, edit video, and write. It's the same instinct. A go
 
 <sub><b>NOW</b></sub>
 
-Building [stewards](https://stewards-nine.vercel.app), an expense sharing web-app that skips the awkward messages.
+Launched [Stewards](https://stewards-nine.vercel.app), an expense sharing web-app that skips the awkward messages.
 
 <sub><b>SELECTED WORK</b></sub>
 
+- [Stewards](https://stewards-nine.vercel.app): expense sharing web app that splits shared costs and keeps the reminders friendly
 - [Arise Asia](https://www.ariseasia.org): built site for international conferences with 4000+ in attendance and 5+ other international editions
 - [Harvest Mission Community Church of Hong Kong](https://hk.hmccglobal.org): church site that I built as a volunteer
 - [Canon LIFE Group Leaders](https://canon-boom.vercel.app): thank-you web app for small group leaders
