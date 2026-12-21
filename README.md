@@ -80,4 +80,4 @@ Launched [Stewards](https://stewards-nine.vercel.app), an expense sharing web-ap
 
 <sub><b>CONNECT</b></sub>
 
-[Email](mailto:tamarayustian@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tamara-yustian) · [Writing](https://medium.com/@tamarayustian) · [Portfolio](https://tamarayustian.vercel.app) · [Readme source](https://github.com/tamarayustian/tamarayustian)
+[Email](mailto:tamarayustian@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tamara-yustian) · [Writing](https://medium.com/@tamarayustian) · [Portfolio](https://tamyustian.com) · [Readme source](https://github.com/tamarayustian/tamarayustian)
